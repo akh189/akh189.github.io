@@ -53,3 +53,17 @@ footer .brand span{background:var(--accent);color:var(--deep)}
 
 @media(min-width:741px){.project-cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .publication-groups{display:grid;gap:2.2rem}.publication-heading{color:var(--muted);margin-bottom:.75rem}.papers h3:not(.publication-heading){font-size:1.15rem}
+
+.hero-compact{background:var(--deep)}
+.hero-compact .hero-copy{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(1.35rem,5vw,4rem);padding-block:clamp(2.3rem,5vw,4.3rem)}
+.hero-compact h1{font-size:clamp(3.25rem,7vw,5.65rem)}
+.hero-compact .intro{max-width:42rem;margin-top:1.1rem}
+.hero-portrait{display:block;width:clamp(8rem,18vw,13.75rem);height:auto;border-radius:.85rem}
+.featured{padding-block:clamp(2.6rem,5vw,4.5rem)}
+.featured-papers article{display:flex;flex-direction:column;padding:0;overflow:hidden}
+.paper-preview{min-height:6.25rem;display:grid;align-items:center;padding:.65rem;background:#fff;border-bottom:1px solid var(--line)}
+.paper-preview img{display:block;width:100%;height:auto}
+.paper-copy{padding:1.15rem;display:flex;flex-direction:column;flex:1}
+.paper-copy h3{font-size:1.12rem}
+.paper-copy .paper-link{font-weight:750;color:#205c54;padding-top:.8rem;margin-top:auto;align-self:flex-start}
+@media(max-width:560px){.hero-compact .hero-copy{grid-template-columns:1fr}.hero-portrait{grid-row:1;width:7rem}}
