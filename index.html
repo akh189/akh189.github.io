@@ -12,10 +12,22 @@
 <meta property="og:image" content="https://akh189.github.io/profile.webp">
 <link rel="stylesheet" href="style.css?v=4bbc738">
 <meta name="google-site-verification" content="ZWDpfcdRq7Owmd9U1jeZ71O_YALfgml63v2QRW1YTp4">
+<style>
+html { scroll-padding-top: calc(var(--header-height, 7rem) + .5rem); }
+body > header { position: sticky; top: 0; z-index: 10; background: var(--paper, #f8fbfa); border-bottom: 1px solid var(--line, #cbdad7); }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="shell bar"><a class="brand" href="#main"><span aria-hidden="true">AK</span> Aashish Khadka</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#technical-skills">Skills</a><a href="#publications">Publications</a><a href="#youtube">YouTube</a><a href="#contact">Contact</a></nav></div></header>
+<script>
+const siteHeader = document.querySelector('body > header');
+function updateHeaderHeight() {
+  document.documentElement.style.setProperty('--header-height', siteHeader.offsetHeight + 'px');
+}
+updateHeaderHeight();
+new ResizeObserver(updateHeaderHeight).observe(siteHeader);
+</script>
 <main id="main">
 <section class="hero hero-compact" aria-labelledby="name">
 <div class="shell hero-copy"><div>
