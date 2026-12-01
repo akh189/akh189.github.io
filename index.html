@@ -18,7 +18,21 @@ body > header { position: sticky; top: 0; z-index: 10; background: var(--paper, 
 </style>
 <style>
 #selected-highlights .highlight-cards { margin-top: 1.25rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.highlight-visual { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .35rem; margin-bottom: 1rem; }
+.highlight-visual { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: .35rem; }
+#selected-highlights .highlight-cards > article > figure { align-self: start; }
+#selected-highlights .highlight-cards > article > h3 { margin: 0; }
+#selected-highlights .highlight-cards > article > p { margin: 0; }
+@media (min-width: 741px) {
+  #selected-highlights .highlight-cards > article {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 4;
+    row-gap: .75rem;
+  }
+}
+@media (max-width: 740px) {
+  #selected-highlights .highlight-cards > article { display: grid; gap: .75rem; }
+}
 @media (max-width: 740px) {
   #selected-highlights .highlight-cards { grid-template-columns: 1fr; }
 }
