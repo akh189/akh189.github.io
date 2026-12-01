@@ -16,6 +16,15 @@
 html { scroll-padding-top: calc(var(--header-height, 7rem) + .5rem); }
 body > header { position: sticky; top: 0; z-index: 10; background: var(--paper, #f8fbfa); border-bottom: 1px solid var(--line, #cbdad7); }
 </style>
+<style>
+#selected-highlights .highlight-cards { margin-top: 1.25rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.highlight-visual { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .35rem; margin-bottom: 1rem; }
+.highlight-stat { display: grid; place-content: center; padding: 1rem; box-sizing: border-box; text-align: center; background: var(--pale); }
+.highlight-stat strong { font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1; }
+@media (max-width: 740px) {
+  #selected-highlights .highlight-cards { grid-template-columns: 1fr; }
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,6 +47,26 @@ new ResizeObserver(updateHeaderHeight).observe(siteHeader);
 </div><img class="hero-portrait" src="profile.webp" alt="Portrait of Aashish Khadka" width="440" height="440"></div>
 </section>
 <div class="location"><div class="shell"><span>Christchurch, New Zealand</span><span>University of Canterbury</span></div></div>
+<section id="selected-highlights" class="shell section" aria-labelledby="highlights-heading">
+<h2 id="highlights-heading">Selected Highlights</h2>
+<div class="cards highlight-cards">
+  <article>
+    <div class="highlight-visual highlight-stat"><strong>13</strong><span>districts across Bagamati Province</span></div>
+    <h3><a href="#industry-experience">Bagamati Provincial Road Projects</a></h3>
+    <p>As a client-side Road Expert, I reviewed road designs and detailed project reports across 13 districts. I also supported construction oversight through site inspections and quality plan reviews.</p>
+  </article>
+  <article>
+    <img class="highlight-visual" src="telegraph-road/7312.webp" alt="Concrete culvert and monitoring equipment at Telegraph Road" loading="lazy" decoding="async">
+    <h3><a href="#research-and-project-supervision">Road Culvert Monitoring Research</a></h3>
+    <p>I tested a low-cost monitoring system in the UC Fluid Lab, then evaluated it at Telegraph Road. The research helps road agencies prioritise culvert inspections and maintenance.</p>
+  </article>
+  <article>
+    <img class="highlight-visual" src="uc-teaching/6109.webp" alt="Aashish Khadka with students during a total station demonstration" loading="lazy" decoding="async">
+    <h3><a href="#teaching-experience">Teaching at the University of Canterbury</a></h3>
+    <p>I help students apply engineering concepts through hydraulics labs, surveying practicals and design projects. I guide students through measurements, design decisions and technical reporting.</p>
+  </article>
+</div>
+</section>
 <section id="about" class="shell section split">
 <div><p class="eyebrow">About me</p><h2>From road design to infrastructure research</h2></div>
 <div><p>I’m a civil engineer based in Christchurch with experience in transport infrastructure planning, asset management, construction supervision, quality assurance and quality control (QA/QC), and technical reporting. My project work in Nepal included preparing bids, tenders, technical proposals and procurement documentation, as well as coordinating with government agencies, consultants and contractors. I have also worked on infrastructure monitoring, risk assessment, and environmental and social safeguards.</p><p>At the University of Canterbury, my PhD research focuses on using low-cost water-level sensors to detect road culvert blockages in real time. The aim is to help road agencies prioritise inspections and plan maintenance.</p><p><a href="https://www.canterbury.ac.nz/about-uc/contact-us/postgrad-directory/aashish-khadka">University of Canterbury profile</a> · <a href="https://nz.linkedin.com/in/aashish-khadka-87192a98">LinkedIn profile</a></p><figure style="margin:1.25rem 0 0"><a href="uc-office.webp"><img src="uc-office.webp" alt="Aashish Khadka at his University of Canterbury office desk" width="1100" height="825" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:.5rem"></a><figcaption style="margin-top:.45rem">My office in the Department of Civil and Environmental Engineering at the University of Canterbury.</figcaption></figure></div>
