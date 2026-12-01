@@ -19,8 +19,6 @@ body > header { position: sticky; top: 0; z-index: 10; background: var(--paper, 
 <style>
 #selected-highlights .highlight-cards { margin-top: 1.25rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .highlight-visual { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .35rem; margin-bottom: 1rem; }
-.highlight-stat { display: grid; place-content: center; padding: 1rem; box-sizing: border-box; text-align: center; background: var(--pale); }
-.highlight-stat strong { font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1; }
 @media (max-width: 740px) {
   #selected-highlights .highlight-cards { grid-template-columns: 1fr; }
 }
@@ -51,9 +49,19 @@ new ResizeObserver(updateHeaderHeight).observe(siteHeader);
 <h2 id="highlights-heading">Selected Highlights</h2>
 <div class="cards highlight-cards">
   <article>
-    <div class="highlight-visual highlight-stat"><strong>13</strong><span>districts across Bagamati Province</span></div>
+    <figure style="margin:0">
+    <img class="highlight-visual" style="object-fit:contain" src="https://upload.wikimedia.org/wikipedia/commons/6/64/Nepal_Bagmati_Pradesh.svg" alt="Map of Nepal with Bagamati Province highlighted in red" width="971" height="563" loading="lazy" decoding="async">
+    <figcaption><small><a href="https://commons.wikimedia.org/wiki/File:Nepal_Bagmati_Pradesh.svg">Map by Biplab Anand</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption>
+    </figure>
     <h3><a href="#industry-experience">Bagamati Provincial Road Projects</a></h3>
     <p>As a client-side Road Expert, I reviewed road designs and detailed project reports across 13 districts. I also supported construction oversight through site inspections and quality plan reviews.</p>
+    <details>
+      <summary>View all 13 Bagamati districts on a map</summary>
+      <figure style="margin:.75rem 0 0">
+        <a href="https://upload.wikimedia.org/wikipedia/commons/0/0a/Districts_of_Bagmati_Pradesh.png"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Districts_of_Bagmati_Pradesh.png" alt="Map showing the boundaries and names of the 13 districts of Bagamati Province" width="1618" height="896" loading="lazy" decoding="async" style="display:block;width:100%;height:auto"></a>
+        <figcaption><small><a href="https://commons.wikimedia.org/wiki/File:Districts_of_Bagmati_Pradesh.png">District map by Heinz OSM</a> · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></small></figcaption>
+      </figure>
+    </details>
   </article>
   <article>
     <img class="highlight-visual" src="telegraph-road/7312.webp" alt="Concrete culvert and monitoring equipment at Telegraph Road" loading="lazy" decoding="async">
